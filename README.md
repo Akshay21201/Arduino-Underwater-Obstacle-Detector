@@ -181,14 +181,6 @@ Arduino-Underwater-Obstacle-Detector/
 
 ---
 
-## Note
-
-This project was completed as a **first-year engineering team project** at **Pune Institute of Computer Technology (PICT)**.
-
-The attached report is the original academic submission and therefore includes the names of all team members.
-
----
-
 ## Author
 
 **Akshay Patankar**
